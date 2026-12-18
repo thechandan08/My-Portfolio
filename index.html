@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chandan Dalai — Full-Stack Developer</title>
+<meta name="description" content="Chandan Dalai is a full-stack developer from Bhubaneswar, India, building MERN-stack web applications.">
+<meta property="og:title" content="Chandan Dalai — Full-Stack Developer">
+<meta property="og:description" content="MERN-stack projects, internships, skills and certifications.">
+<meta name="theme-color" content="#070707">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>try{var m=localStorage.getItem("mode");if(m==="light"||m==="dark")document.documentElement.setAttribute("data-mode",m)}catch(e){}</script>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div id="bar"></div><div id="cur"></div>
+
+<div id="loader" aria-hidden="true">
+  <div class="row mono"><span>Loading portfolio</span><span id="count">000</span></div>
+  <div class="big">Chandan<br><em>Dalai</em></div>
+  <div class="row mono"><span>Full-stack developer</span><span>Bhubaneswar · India</span></div>
+</div>
+
+<header>
+  <nav>
+    <a href="#home" class="logo">Chandan <em>Dalai</em></a>
+    <div class="links">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Internships</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#profiles">Coding Profiles</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+    </div>
+    <button class="btn nav-cta" data-pal style="padding:8px 12px"><span class="kbd">/</span> Menu</button>
+    <a href="#contact" class="btn nav-cta">Let's talk <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+    <div id="mode" role="group" aria-label="Colour theme">
+  <button type="button" data-m="light" aria-label="Light theme" title="Light"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg></button>
+  <button type="button" data-m="dark" aria-label="Dark theme" title="Dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg></button>
+</div>
+    <button id="burger" aria-label="Open menu">MENU</button>
+  </nav>
+</header>
+<div id="menu">
+  <a href="#home"><span>00</span>Home</a><a href="#about"><span>01</span>About</a><a href="#skills"><span>02</span>Skills</a><a href="#experience"><span>03</span>Internships</a><a href="#projects"><span>04</span>Projects</a><a href="#achievements"><span>05</span>Achievements</a><a href="#profiles"><span>06</span>Coding Profiles</a><a href="#certifications"><span>07</span>Certifications</a><a href="#contact"><span>08</span>Contact</a>
+</div>
+
+<main>
+<!-- HOME -->
+<section id="home">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-text">
+        <div class="hl mono rv"><i></i>Full-stack developer · Bhubaneswar, India</div>
+        <h1 class="rv">
+          <span class="hi">Hey, I'm</span>
+          <span class="nm">Chandan <em>Dalai</em></span>
+        </h1>
+        <div class="role rv" aria-label="Full Stack Developer, Problem Solver, React Developer"><span class="pre">I am a</span> <span class="typed" id="typed">Full Stack Developer</span><span class="caret" aria-hidden="true"></span></div>
+        <p class="hero-copy rv">Computer Science undergraduate (CGPA 8.80) focused on full-stack web development with the MERN stack. I build secure APIs and clean, responsive React interfaces. Looking for a role in a team where I can contribute and grow.</p>
+        <div class="cta-row rv">
+          <a class="btn pri" href="#projects">Explore my work <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 2v10M3 8l4 4 4-4"/></svg></a>
+          <a class="btn" href="assets/Chandan-Dalai-Resume.pdf" target="_blank" rel="noopener" data-resume>View resume <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+          <a class="btn" href="#contact">Start a conversation <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+        </div>
+        <div class="soc rv" aria-label="Contact links">
+          <a href="tel:+918260870820" aria-label="Call +91 82608 70820" title="Call · +91 82608 70820"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.8 4.5-2.2 1.4a11 11 0 005.5 5.5l1.4-2.2L20 15v3.5a1.5 1.5 0 01-1.6 1.5C10.7 19.5 4.5 13.3 4 5.6A1.5 1.5 0 015 4z"/></svg></a>
+          <a href="mailto:dalaichandan196@gmail.com" aria-label="Email dalaichandan196@gmail.com" title="Email · dalaichandan196@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg></a>
+          <a href="https://www.linkedin.com/in/chandan-dalai-085c/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2 3.8-2 4.06 0 4.84 2.55 4.84 5.9V21h-4v-5.2c0-1.25-.02-2.85-1.8-2.85-1.8 0-2.07 1.36-2.07 2.76V21h-4z"/></svg></a>
+          <a href="https://github.com/thechandan08" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.9.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 015 0c1.9-1.29 2.74-1.02 2.74-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="photo-box rv">
+        <div class="frame" tabindex="0">
+          <img src="assets/hero-photo.jpg" alt="Chandan Dalai in a navy blazer, smiling" width="960" height="1280">
+          <div class="ptag"><i></i><div><b>Chandan Dalai</b><span>Full-stack developer · Open to work</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="hint mono"><i></i>Scroll to explore</div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap">
+  <div class="sec-head rv"><div class="kick mono">Who I am</div><h2 class="title">About me</h2></div>
+  <div class="about-grid">
+    <div class="about-text rv">
+      <p>I'm a <b>Computer Science undergraduate</b> at Gandhi Engineering College, Bhubaneswar, and a <em>full-stack developer</em> who enjoys turning an idea into a working product.</p>
+      <p>My stack is <b>MongoDB, Express.js, React.js and Node.js</b>. I'm strong in Data Structures, OOP and SQL, and I learn fastest by building: a hospital management system with secure JWT login, and a task board with priorities, filters and saved state.</p>
+      <p>I've interned in <b>web development</b> and <b>AI/ML</b>. I'm looking for a real-world team where I can learn, contribute and grow.</p>
+    </div>
+    <div class="aside rv">
+      <div class="snap">
+        <div class="kick mono">Academic snapshot</div>
+        <h3>B.Tech, Computer Science &amp; Engineering</h3>
+        <div class="snap-row">
+          <div><span>Current year</span><b>Final year</b><i>2023 – 2027</i></div>
+          <div><span>CGPA</span><b class="cgn"><em data-n="8.8" data-d="2">0</em></b><i>out of 10</i></div>
+        </div>
+        <div class="learn"><span>Learning interests</span>
+          <div class="tags"><span class="tag">MERN stack</span><span class="tag">Data Structures &amp; Algorithms</span><span class="tag">Open source</span><span class="tag">Cloud &amp; Generative AI</span></div>
+        </div>
+      </div>
+      <div class="facts">
+        <div class="fact"><span>Location</span><b>Bhubaneswar, Odisha</b></div>
+        <div class="fact"><span>Degree</span><b>B.Tech CSE · 2023–2027</b></div>
+        <div class="fact"><span>Core stack</span><b>MERN stack</b></div>
+        <div class="fact"><span>Strong in</span><b>DSA · OOP · SQL</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="edu-block">
+    <div class="sub-head rv"><div class="kick mono">My journey</div><h3>Education</h3></div>
+    <div class="edu-steps">
+      <div class="estep rv"><span class="ydot"></span><div class="ebox"><span class="chip mono">2019 – 2020</span><h4>HSE · 10th</h4><p>Budhagiri Vidya Pitha School, Buguda</p></div></div>
+      <div class="estep rv"><span class="ydot"></span><div class="ebox"><span class="chip mono">2020 – 2022</span><h4>CHSE · 12th, Science</h4><p>People's College, Buguda</p></div></div>
+      <div class="estep now rv"><span class="ydot"></span><div class="ebox"><span class="chip mono">2023 – 2027</span><span class="badge2 mono">Pursuing</span><h4>B.Tech, Computer Science Engineering</h4><p>Gandhi Engineering College, Bhubaneswar</p><div class="cg"><b>8.80</b><span>CGPA</span></div></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SKILLS -->
+<section id="skills"><div class="wrap">
+  <div class="sec-head rv"><div class="kick mono">What I work with</div><h2 class="title">Skills</h2></div>
+  <div class="sgrid" id="sgrid"></div>
+</div></section>
+
+<!-- EXPERIENCE -->
+<section id="experience"><div class="wrap">
+  <div class="sec-head rv"><div class="kick mono">Where I've worked</div><h2 class="title">Internships</h2></div>
+  <div class="ex-grid"><article class="xbox rv">
+      <div class="xtop"><span class="chip mono">Jul 2025 – Aug 2025</span></div>
+      <h3>Web Development Intern</h3><div class="org">VaultofCodes</div>
+      <ul><li>Built responsive web pages with HTML, CSS and JavaScript for desktop, tablet and mobile.</li><li>Made reusable components such as navigation bars and forms with semantic HTML and modular CSS.</li><li>Fixed UI and cross-browser issues to improve structure and consistency.</li></ul>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+    </article><article class="xbox rv">
+      <div class="xtop"><span class="chip mono">Aug 2025 – Sep 2025</span></div>
+      <h3>AI / ML Intern</h3><div class="org">Edunet Foundation · AICTE &amp; Shell</div>
+      <ul><li>Cleaned and analyzed datasets using Pandas and NumPy.</li><li>Built beginner-level prediction models with Scikit-learn on real datasets.</li><li>Evaluated model results to understand practical uses of machine learning.</li></ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Scikit-learn</span></div>
+    </article></div>
+</div></section>
+
+<!-- PROJECTS -->
+<section id="projects" style="padding-top:0"><div class="wrap">
+  <div class="sec-head rv"><div class="kick mono">What I've built</div><h2 class="title">Projects</h2></div>
+  <div class="pstack">
+    <article class="pcard pwide rv">
+      <div class="pmedia"><div class="pbar"><i></i><i></i><i></i><span>hms-vo43-git-main-chandu-bae6.vercel.app</span></div>
+      <div class="pshot"><img src="assets/projects/hms.jpg" alt="Hospital Management System home page" loading="lazy"></div></div>
+      <div class="pside"><div class="pbody">
+        <div class="pnum mono">MERN stack</div>
+        <h3>Hospital Management System</h3>
+        <p class="pdesc">A hospital and clinic management platform, live as ChanduMedics, that keeps patients, doctors and appointments together in one system with role-based access for staff.</p>
+        <ul><li>Full-stack app with a responsive React frontend and Node/Express REST APIs.</li><li>MongoDB schemas for patients, doctors and appointments with full CRUD.</li><li>Secure JWT login and appointment booking.</li></ul>
+        <div class="tlabel mono">Tech used</div>
+        <div class="tags"><span class="tag">MongoDB</span><span class="tag">Express.js</span><span class="tag">React.js</span><span class="tag">Node.js</span></div>
+      </div>
+      <div class="pfoot2">
+        <a class="btn pri" href="https://hms-vo43-git-main-chandu-bae6.vercel.app/" target="_blank" rel="noopener">Live demo <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+        <a class="btn" href="https://github.com/thechandan08/HMS" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+      </div></div>
+    </article>
+    <div class="pgrid">
+    <article class="pcard  rv">
+      <div class="pbar"><i></i><i></i><i></i><span>task-management-app-i76h.vercel.app</span></div>
+      <div class="pshot"><img src="assets/projects/taskboard.jpg" alt="TaskBoard task management system" loading="lazy"></div>
+      <div class="pbody">
+        <div class="pnum mono">React app</div>
+        <h3>TaskBoard · Task Management System</h3>
+        <p class="pdesc">A clean, dark task manager for planning your day. Add a task, give it a priority and a category, and see what is still pending at a glance.</p>
+        <ul><li>Add, edit, delete and complete daily tasks.</li><li>High / Medium / Low priority and category filters (Study, Personal, Work).</li><li>Tasks are saved in LocalStorage so they stay after a refresh.</li></ul>
+        <div class="tlabel mono">Tech used</div>
+        <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">CSS</span><span class="tag">HTML</span></div>
+      </div>
+      <div class="pfoot2">
+        <a class="btn pri" href="https://task-management-app-i76h.vercel.app/" target="_blank" rel="noopener">Live demo <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+        <a class="btn" href="https://github.com/thechandan08/task-management-app" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+      </div>
+    </article>
+    <article class="pcard  rv">
+      <div class="pbar"><i></i><i></i><i></i><span>yummybite-lemon.vercel.app</span></div>
+      <div class="pshot"><img src="assets/projects/yummybite.jpg" alt="YummyBite food delivery home page" loading="lazy"></div>
+      <div class="pbody">
+        <div class="pnum mono">Frontend</div>
+        <h3>YummyBite · Food Delivery Application</h3>
+        <p class="pdesc">A food and grocery delivery website with a warm, easy-to-browse layout. Search for biryani, pizza or cake, choose a delivery location and order from food, grocery and dessert sections.</p>
+        <ul><li>Cuisine categories with veg / non-veg filters.</li><li>Cart with portion size, spice level and add-ons, plus sign in and sign up.</li><li>Grocery and dessert sections, with a delivery address selector.</li></ul>
+        <div class="tlabel mono">Tech used</div>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      </div>
+      <div class="pfoot2">
+        <a class="btn pri" href="https://yummybite-lemon.vercel.app/" target="_blank" rel="noopener">Live demo <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+        <a class="btn" href="https://github.com/thechandan08/yummybite-" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+      </div>
+    </article>
+    </div>
+  </div>
+</div></section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements"><div class="wrap">
+  <div class="sec-head rv"><div class="kick mono">Proof of practice</div><h2 class="title">Achievements</h2></div>
+  <div class="ach2">
+    <article class="abox rv">
+      <div class="ahead"><span class="ico mono">OS</span><div><div class="kick mono">Open source · GirlScript Summer of Code</div><h3>GSSoC Contributor</h3></div></div>
+      <ul class="alist"><li>Contributed to open-source projects under GirlScript Summer of Code.</li><li>Worked with Git, GitHub and pull requests.</li><li>Collaborated with maintainers and other contributors.</li></ul>
+    </article>
+    <article class="abox rv">
+      <div class="ahead"><span class="ico mono">CC</span><div><div class="kick mono">CodeChef</div><h3>500 problems, 100-day streak</h3></div></div>
+      <div class="badges"><span class="bdg gold"><i></i>Gold badge · 500 problems</span><span class="bdg dia"><i></i>Diamond badge · 100-day streak</span></div>
+      <p>Regular coding practice and consistency, solving problems almost every day to build speed and accuracy.</p>
+    </article>
+    <article class="abox rv">
+      <div class="ahead"><span class="ico mono">LC</span><div><div class="kick mono">LeetCode</div><h3>243 problems solved</h3></div></div>
+      <div class="badges"><span class="bdg gold"><i></i>100 Days Badge 2026</span><span class="bdg"><i></i>164-day best streak</span></div>
+      <p>69 easy, 128 medium and 46 hard problems, with steady daily submissions across the year.</p>
+    </article>
+    <article class="abox rv">
+      <div class="ahead"><span class="ico mono">TF</span><div><div class="kick mono">GEC Tech Fest 2024</div><h3>Event coordinator &amp; participant</h3></div></div>
+      <ul class="alist"><li>Coordinated the Group Discussion event.</li><li>Participated in the Blind Coding competition and received a certificate.</li></ul>
+    </article>
+  </div>
+</div></section>
+
+<!-- CODING PROFILES -->
+<section id="profiles"><div class="wrap">
+  <div class="sec-head rv"><div class="kick mono">Where I practise</div><h2 class="title">Coding profiles</h2></div>
+  <div class="pf2">
+    <a class="prof2 rv" href="https://www.codechef.com/users/thechandan08" target="_blank" rel="noopener" aria-label="CodeChef profile, opens in a new tab">
+      <div class="pshot2"><img src="assets/projects/p-codechef.jpg" alt="CodeChef profile of Chandan Dalai" loading="lazy"></div>
+      <div class="pb"><div class="kick mono">CodeChef</div><h3>thechandan08</h3><ul class="alist"><li>Regular problem solving and contests</li><li>Gold and Diamond badges earned</li><li>Focus on daily consistency</li></ul><span class="view mono">View profile ↗</span></div>
+    </a>
+    <a class="prof2 rv" href="https://leetcode.com/u/thechandan_088/" target="_blank" rel="noopener" aria-label="LeetCode profile, opens in a new tab">
+      <div class="pshot2"><img src="assets/projects/p-leetcode.jpg" alt="LeetCode profile of Chandan Dalai" loading="lazy"></div>
+      <div class="pb"><div class="kick mono">LeetCode</div><h3>thechandan_088</h3><ul class="alist"><li>Daily data structures practice</li><li>100 Days Badge 2026</li><li>Easy, medium and hard problems</li></ul><span class="view mono">View profile ↗</span></div>
+    </a>
+    <a class="prof2 rv" href="https://www.geeksforgeeks.org/profile/dalaichaib7m?from=explore" target="_blank" rel="noopener" aria-label="GeeksforGeeks profile, opens in a new tab">
+      <div class="pshot2"><img src="assets/projects/p-gfg.jpg" alt="GeeksforGeeks profile of Chandan Dalai" loading="lazy"></div>
+      <div class="pb"><div class="kick mono">GeeksforGeeks</div><h3>dalaichaib7m</h3><ul class="alist"><li>Practice on DSA and core CS</li><li>Coding score and institute rank</li><li>Problem of the day practice</li></ul><span class="view mono">View profile ↗</span></div>
+    </a>
+    <a class="prof2 rv" href="https://www.hackerrank.com/profile/dalaichandan196" target="_blank" rel="noopener" aria-label="HackerRank profile, opens in a new tab">
+      <div class="pshot2"><img src="assets/projects/p-hackerrank.jpg" alt="HackerRank profile of Chandan Dalai" loading="lazy"></div>
+      <div class="pb"><div class="kick mono">HackerRank</div><h3>dalaichandan196</h3><ul class="alist"><li>Skill practice, mainly SQL</li><li>SQL (Basic) certificate earned</li><li>Problem-solving challenges</li></ul><span class="view mono">View profile ↗</span></div>
+    </a>
+  </div>
+</div></section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications"><div class="wrap">
+  <div class="sec-head rv"><div class="kick mono">Always learning</div><h2 class="title">Certifications</h2></div>
+  <div class="certs">
+    <div class="cert rv"><div class="mono">Sep 2026 · IBM</div><h4>Web Development Fundamentals</h4></div>
+    <div class="cert rv"><div class="mono">Sep 2026 · freeCodeCamp</div><h4>Responsive Web Design</h4></div>
+    <div class="cert rv"><div class="mono">Oct 2026 · HackerRank</div><h4>SQL (Basic) Certificate</h4></div>
+    <div class="cert rv"><div class="mono">Mar 2026 · Google Cloud</div><h4>Introduction to Generative AI</h4></div>
+  </div>
+</div></section>
+
+<!-- CONTACT -->
+<section id="contact" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="sec-head rv"><div class="kick mono">Let's build something</div><h2 class="title">Get in touch</h2></div>
+  <div class="c2">
+    <div class="c2l">
+      <p class="c2lead rv">Open to internships, full-stack roles and open-source work. The quickest way to reach me is a short email or a call.</p>
+      <div class="crow rv"><span class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg></span><div><span class="mono">Email</span><a href="mailto:dalaichandan196@gmail.com">dalaichandan196@gmail.com</a></div><button class="btn" id="copyMail" type="button">Copy</button></div>
+      <div class="crow rv"><span class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.8 4.5-2.2 1.4a11 11 0 005.5 5.5l1.4-2.2L20 15v3.5a1.5 1.5 0 01-1.6 1.5C10.7 19.5 4.5 13.3 4 5.6A1.5 1.5 0 015 4z"/></svg></span><div><span class="mono">Phone</span><a href="tel:+918260870820">+91 82608 70820</a></div></div>
+      <div class="crow rv"><span class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><div><span class="mono">Location</span><b>Bhubaneswar, Odisha, India</b></div></div>
+      <div class="open rv"><span class="mono">Open to</span>
+        <ul><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i>Software development internships</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i>Full-stack developer roles</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i>Freelance web projects</li><li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i>Open-source collaboration</li></ul></div>
+      <div class="csoc rv">
+        <a href="https://www.linkedin.com/in/chandan-dalai-085c/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2 3.8-2 4.06 0 4.84 2.55 4.84 5.9V21h-4v-5.2c0-1.25-.02-2.85-1.8-2.85-1.8 0-2.07 1.36-2.07 2.76V21h-4z"/></svg></a>
+        <a href="https://github.com/thechandan08" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.1-1.47-1.1-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.9.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 015 0c1.9-1.29 2.74-1.02 2.74-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg></a>
+        <a class="btn" href="assets/Chandan-Dalai-Resume.pdf" target="_blank" rel="noopener" data-resume>View résumé <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a>
+      </div>
+    </div>
+    <form class="cform rv" id="form">
+      <h3>Send a message</h3>
+      <label class="field"><span class="mono">Your name</span><input id="f-name" name="name" required autocomplete="name" placeholder="Your name"></label>
+      <label class="field"><span class="mono">Your email</span><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+      <label class="field"><span class="mono">What's this about?</span>
+        <select id="f-topic" name="topic"><option>Internship opportunity</option><option>Full-time role</option><option>Freelance project</option><option>Just saying hi</option></select></label>
+      <label class="field"><span class="mono">Message</span><textarea id="f-msg" name="msg" required placeholder="Tell me a little about it"></textarea></label>
+      <button class="btn pri" type="submit">Send message <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></button>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap mono"><span>© 2026 Chandan Dalai</span><span>Designed &amp; built by Chandan · Press <span class="kbd">/</span> for commands</span><a href="#home">Back to top ↑</a></div></footer>
+
+<button class="btn" id="fab" data-pal aria-label="Open command menu"><span class="kbd">/</span> Commands</button>
+
+<div id="resume" role="dialog" aria-modal="true" aria-label="Résumé" hidden>
+  <div class="rbar"><span class="mono">Résumé · Chandan Dalai</span><div class="racts"><a class="btn" href="assets/Chandan-Dalai-Resume.pdf" target="_blank" rel="noopener">Open PDF <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg></a><button class="btn" id="rclose" type="button">Close ✕</button></div></div>
+  <div class="rbody" id="rbody"><img src="assets/resume-1.jpg" alt="Résumé of Chandan Dalai"></div>
+</div>
+
+<div id="pal"><div class="pbox">
+  <input id="pin" placeholder="Type a command… (about, projects, resume, accent, bw)" autocomplete="off">
+  <div class="plist" id="plist"></div>
+  <div class="pfoot mono">↑↓ navigate · enter select · esc close</div>
+</div></div>
+<div id="toast"></div>
+
+<script>
+document.documentElement.classList.add('js');
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+
+/* ---- icons (inline SVG, 24x24) ---- */
+const IC={
+ python:['#4b8bbe','<path d="M11.9 3C8.6 3 8.8 4.4 8.8 4.4V6h3.2v.5H7.6S5 6.2 5 9.9s2.3 3.5 2.3 3.5h1.4v-1.7s-.1-2.3 2.3-2.3h3.2s2.2 0 2.2-2.2V5.1S16.8 3 11.9 3zm-1.8 1.2a.7.7 0 110 1.4.7.7 0 010-1.4z" fill="#4b8bbe"/><path d="M12.1 21c3.3 0 3.1-1.4 3.1-1.4V18H12v-.5h4.4s2.6.3 2.6-3.4-2.3-3.5-2.3-3.5h-1.4v1.7s.1 2.3-2.3 2.3H9.8s-2.2 0-2.2 2.2v2.8S7.2 21 12.1 21zm1.8-1.2a.7.7 0 110-1.4.7.7 0 010 1.4z" fill="#ffd43b"/>'],
+ react:['#61dafb','<g fill="none" stroke="#61dafb" stroke-width="1.3"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="1.8" fill="#61dafb"/>'],
+ node:['#5fa04e','<path d="M12 2.5l8 4.6v9.8l-8 4.6-8-4.6V7.1z" fill="none" stroke="#5fa04e" stroke-width="1.6" stroke-linejoin="round"/><text x="12" y="15" text-anchor="middle" font-size="7.5" font-weight="700" fill="#5fa04e" font-family="monospace">JS</text>'],
+ mongodb:['#47a248','<path d="M12 2c.6 1.3 5.2 5 5.2 10 0 3.6-2.5 6.1-4.7 7.1L12.2 22h-.6l-.2-2.9c-2.4-1-4.6-3.5-4.6-7.1C6.8 7 11.4 3.3 12 2z" fill="#47a248"/>'],
+ html5:['#e44d26','<path d="M4.5 3h15l-1.4 16.2L12 21l-6.1-1.8z" fill="#e44d26"/><path d="M12 5v14.3l4.9-1.4L18 5z" fill="#f16529"/><text x="12" y="15" text-anchor="middle" font-size="8" font-weight="700" fill="#fff" font-family="sans-serif">5</text>'],
+ css3:['#2d79c7','<path d="M4.5 3h15l-1.4 16.2L12 21l-6.1-1.8z" fill="#1572b6"/><path d="M12 5v14.3l4.9-1.4L18 5z" fill="#33a9dc"/><text x="12" y="15" text-anchor="middle" font-size="8" font-weight="700" fill="#fff" font-family="sans-serif">3</text>'],
+ js:['#f7df1e','<rect x="3.5" y="3.5" width="17" height="17" rx="2.5" fill="#f7df1e"/><text x="13.5" y="17" text-anchor="middle" font-size="8.5" font-weight="800" fill="#111" font-family="sans-serif">JS</text>'],
+ c:['#7b9cf0','<circle cx="12" cy="12" r="8.5" fill="none" stroke="#7b9cf0" stroke-width="1.6"/><text x="12" y="16" text-anchor="middle" font-size="11" font-weight="700" fill="#7b9cf0" font-family="sans-serif">C</text>'],
+ java:['#f89820','<path d="M8 11h9v3.5a3.5 3.5 0 01-3.5 3.5h-2A3.5 3.5 0 018 14.5zM17 12h1a1.8 1.8 0 010 3.6h-1.2M10 8c0-1 1-1.2 1-2.2M13 8c0-1 1-1.2 1-2.2" fill="none" stroke="#f89820" stroke-width="1.4" stroke-linecap="round"/>'],
+ mysql:['#00b4d8','<g fill="none" stroke="#00b4d8" stroke-width="1.5"><ellipse cx="12" cy="6" rx="6.5" ry="2.6"/><path d="M5.5 6v12c0 1.4 2.9 2.6 6.5 2.6s6.5-1.2 6.5-2.6V6M5.5 12c0 1.4 2.9 2.6 6.5 2.6s6.5-1.2 6.5-2.6"/></g>'],
+ db:['#2dd4bf','<g fill="none" stroke="#2dd4bf" stroke-width="1.5"><ellipse cx="12" cy="6" rx="6.5" ry="2.6"/><path d="M5.5 6v12c0 1.4 2.9 2.6 6.5 2.6s6.5-1.2 6.5-2.6V6M5.5 12c0 1.4 2.9 2.6 6.5 2.6s6.5-1.2 6.5-2.6"/></g>'],
+ git:['#f1502f','<g fill="none" stroke="#f1502f" stroke-width="1.6"><circle cx="7" cy="5.5" r="2"/><circle cx="7" cy="18.5" r="2"/><circle cx="17" cy="9" r="2"/><path d="M7 7.5v9M17 11c0 3-4 3-8.5 6.5"/></g>'],
+ github:['#e6e9f5','<path fill="#e6e9f5" d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.48 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0112 6.84c.85 0 1.7.12 2.5.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .26.18.58.69.48A10.03 10.03 0 0022 12.25C22 6.58 17.52 2 12 2z"/>'],
+ vscode:['#3aa0f3','<path d="M16.5 3.5L20 5.2v13.6l-3.5 1.7L8 13l-3.5 2.8L3 15V9l1.5-.8L8 11z" fill="#3aa0f3"/>'],
+ intellij:['#fe315d','<rect x="4" y="4" width="16" height="16" rx="2" fill="#111" stroke="#fe315d" stroke-width="1.5"/><rect x="7" y="16" width="6" height="1.5" fill="#fff"/><text x="7" y="13.5" font-size="6.5" font-weight="800" fill="#fff" font-family="sans-serif">IJ</text>'],
+ express:['#c9cde0','<text x="12" y="15.5" text-anchor="middle" font-size="10" font-weight="700" fill="#c9cde0" font-family="serif" font-style="italic">ex</text>'],
+ pandas:['#a78bfa','<g fill="#a78bfa"><rect x="6" y="4" width="2.5" height="7"/><rect x="6" y="13" width="2.5" height="7"/><rect x="15.5" y="4" width="2.5" height="7"/><rect x="15.5" y="13" width="2.5" height="7"/></g><rect x="10.8" y="8" width="2.5" height="9" fill="#ffd166"/>'],
+ numpy:['#4dabcf','<path d="M12 3l7.5 4.2v8.6L12 20l-7.5-4.2V7.2zM12 11.5V20M4.5 7.2L12 11.5l7.5-4.3" fill="none" stroke="#4dabcf" stroke-width="1.5" stroke-linejoin="round"/>'],
+ sklearn:['#f7931e','<circle cx="9" cy="12" r="4.5" fill="#f7931e"/><circle cx="15.5" cy="12" r="4.5" fill="#3399cc" opacity=".85"/>'],
+ dsa:['#7cf0a6','<path d="M12 4v5M12 9l-5.5 5M12 9l5.5 5" stroke="#7cf0a6" stroke-width="1.5" fill="none"/><circle cx="12" cy="4" r="2" fill="#7cf0a6"/><circle cx="6.5" cy="15" r="2.2" fill="#7cf0a6"/><circle cx="17.5" cy="15" r="2.2" fill="#7cf0a6"/>'],
+ oop:['#ff9bd0','<rect x="4" y="4" width="9" height="9" rx="2" fill="none" stroke="#ff9bd0" stroke-width="1.5"/><rect x="11" y="11" width="9" height="9" rx="2" fill="#ff9bd0" opacity=".85"/>']
+};
+function icon(k){const i=IC[k];return i?`<span class="ib" style="--c:${i[0]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i[1]}</svg></span>`:''}
+
+/* ---- tech strip ---- */
+(function(){
+  const t=[['react','React'],['html5','HTML5'],['css3','CSS3'],['js','JavaScript'],['node','Node.js'],['express','Express.js'],['mongodb','MongoDB'],['python','Python'],['mysql','MySQL'],['java','Java'],['c','C'],['git','Git'],['github','GitHub'],['vscode','VS Code'],['intellij','IntelliJ IDEA']];
+  const h=t.map(([k,n])=>`<div class="tp">${icon(k)}${n}</div>`).join('');
+  $('#track').innerHTML=h+h;
+})();
+
+/* ---- skills ---- */
+(function(){
+  const S=[
+   ['Programming Languages',[['c','C'],['java','Java'],['js','JavaScript'],['python','Python']]],
+   ['Web Technologies',[['html5','HTML5'],['css3','CSS3'],['react','React.js'],['node','Node.js'],['express','Express.js']]],
+   ['Databases',[['mongodb','MongoDB'],['mysql','MySQL']]],
+   ['Core Concepts',[['dsa','Data Structures & Algorithms'],['oop','OOP'],['db','DBMS']]],
+   ['Tools & Platforms',[['git','Git'],['github','GitHub'],['vscode','VS Code'],['intellij','IntelliJ IDEA']]],
+   ['Data & AI/ML',[['python','Python'],['pandas','Pandas'],['numpy','NumPy'],['sklearn','Scikit-learn']]],
+   ['Soft Skills',[[0,'Communication'],[0,'Teamwork'],[0,'Problem Solving'],[0,'Time Management'],[0,'Adaptability']]]
+  ];
+  $('#sgrid').innerHTML=S.map(([t,a])=>`<div class="sc rv${t==='Soft Skills'?' wide':''}"><h3>${t}</h3><div class="sp-wrap">${a.map(([k,n])=>k?`<span class="sp">${icon(k)}${n}</span>`:`<span class="sp plain">${n}</span>`).join('')}</div></div>`).join('');
+})();
+
+/* ---- loader ---- */
+(function(){
+  const c=$('#count'),L=$('#loader');let n=0;
+  const t=setInterval(()=>{n+=Math.ceil(Math.random()*14);if(n>=100){n=100;clearInterval(t);setTimeout(()=>{L.classList.add('done');setTimeout(()=>L.remove(),1000);reveal()},220)}c.textContent=String(n).padStart(3,'0')},32);
+})();
+
+/* ---- reveal, counters, nav state ---- */
+let io;
+function reveal(){
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);$$('[data-n]',e.target).forEach(count)}}),{threshold:.1});
+  $$('.rv').forEach(el=>io.observe(el));
+}
+function count(el){
+  const to=+el.dataset.n,d=+(el.dataset.d||0),s=el.dataset.s||'';let st=null;
+  const f=ts=>{st=st||ts;const p=Math.min((ts-st)/1300,1),v=to*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d)+(p===1?s:'');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f);
+}
+const secs=$$('main section'),links=$$('.links a');
+addEventListener('scroll',()=>{
+  const h=document.documentElement;$('#bar').style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%';
+  let cur='home';secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
+},{passive:true});
+
+/* ---- mobile menu ---- */
+const menu=$('#menu');
+$('#burger').onclick=()=>{menu.classList.toggle('open');$('#burger').textContent=menu.classList.contains('open')?'CLOSE':'MENU'};
+$$('#menu a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');$('#burger').textContent='MENU'});
+
+/* ---- cursor + project tilt ---- */
+const cur=$('#cur');
+addEventListener('pointermove',e=>{
+  cur.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;
+  cur.classList.toggle('big',!!e.target.closest('a,button,.sp,.sc,.cert,.acard'));
+});
+$$('.tilt').forEach(m=>{
+  m.addEventListener('pointermove',e=>{const r=m.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;m.style.transform=`rotateY(${x*9}deg) rotateX(${-y*9}deg)`});
+  m.addEventListener('pointerleave',()=>m.style.transform='');
+});
+
+/* ---- contact ---- */
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2600)}
+$('#copyMail').onclick=()=>{const m='dalaichandan196@gmail.com';try{navigator.clipboard.writeText(m).then(()=>toast('Email copied'),()=>toast(m))}catch(e){toast(m)}};
+$('#form').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  const body=`${f.get('msg')}\n\n— ${f.get('name')} (${f.get('email')})`;
+  location.href=`mailto:dalaichandan196@gmail.com?subject=${encodeURIComponent(f.get('topic')+' — from '+f.get('name'))}&body=${encodeURIComponent(body)}`;
+  toast('If your mail app did not open, write to dalaichandan196@gmail.com');
+});
+
+
+/* ---- theme toggle ---- */
+let ai=0;
+function setMode(m,save){
+  document.documentElement.setAttribute('data-mode',m);
+  document.documentElement.style.removeProperty('--accent');ai=0;
+  $$('#mode button').forEach(b=>{const on=b.dataset.m===m;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  const tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.content=m==='light'?'#f6f6f3':'#070707';
+  if(window.repaintDust)window.repaintDust();
+  if(save){try{localStorage.setItem('mode',m)}catch(e){}}
+}
+$$('#mode button').forEach(b=>b.onclick=()=>setMode(b.dataset.m,true));
+setMode(document.documentElement.getAttribute('data-mode')==='light'?'light':'dark',false);
+
+/* ---- typed role line ---- */
+(function(){
+  const el=$('#typed'),W=['Full Stack Developer','Problem Solver','React Developer'];
+  if(!el||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  let wi=0,ci=W[0].length,del=true;
+  function tick(){
+    const w=W[wi];let d=del?38:78;
+    if(del){ci--;if(ci<=0){ci=0;del=false;wi=(wi+1)%W.length;d=320}}
+    else{ci++;if(ci>=W[wi].length){ci=W[wi].length;del=true;d=1900}}
+    el.textContent=W[wi].slice(0,ci)||'\u00a0';
+    setTimeout(tick,d);
+  }
+  setTimeout(tick,2200);
+})();
+
+/* ---- command palette ---- */
+const ACC=['#ff6a2b','#c6f24e','#5ab0ff','#ff4f9a'];
+const go=id=>()=>$(id).scrollIntoView({behavior:'smooth'});
+const CMD=[
+ ['Go to Home','home',go('#home')],['Go to About','about',go('#about')],['Go to Skills','skills',go('#skills')],['Go to Internships','experience',go('#experience')],
+ ['Go to Projects','projects',go('#projects')],['Go to Achievements','achievements',go('#achievements')],['Go to Coding Profiles','profiles',go('#profiles')],['Go to Certifications','certifications',go('#certifications')],['Go to Contact','contact',go('#contact')],
+ ['View résumé','resume',()=>window.openResume&&window.openResume()],
+ ['Send an email','email',()=>location.href='mailto:dalaichandan196@gmail.com'],
+ ['Open GitHub','github',()=>open('https://github.com/thechandan08','_blank')],
+ ['Open LinkedIn','linkedin',()=>open('https://www.linkedin.com/in/chandan-dalai-085c/','_blank')],
+ ['Change accent colour','accent',()=>{ai=(ai+1)%ACC.length;document.documentElement.style.setProperty('--accent',ACC[ai])}],
+ ['Switch light / dark theme','theme',()=>setMode(document.documentElement.getAttribute('data-mode')==='light'?'dark':'light',true)],
+ ['Toggle black & white','bw',()=>{document.body.classList.remove('neg');document.body.classList.toggle('bw')}],
+ ['Toggle negative','negative',()=>{document.body.classList.remove('bw');document.body.classList.toggle('neg')}],
+ ['Clear effects','clear',()=>document.body.classList.remove('bw','neg')]
+];
+const pal=$('#pal'),pin=$('#pin'),pl=$('#plist');let sel=0,shown=CMD;
+function render(){pl.innerHTML=shown.map((c,i)=>`<div class="pitem${i===sel?' sel':''}" data-i="${i}">${c[0]}<span>${c[1]}</span></div>`).join('')||'<div class="pitem">No match</div>'}
+function openP(){pal.classList.add('open');pin.value='';shown=CMD;sel=0;render();setTimeout(()=>pin.focus(),20)}
+function closeP(){pal.classList.remove('open')}
+function run(i){const c=shown[i];if(c){closeP();c[2]()}}
+$$('[data-pal]').forEach(b=>b.onclick=openP);
+pal.addEventListener('click',e=>{if(e.target===pal)closeP();const it=e.target.closest('.pitem[data-i]');if(it)run(+it.dataset.i)});
+pin.addEventListener('input',()=>{const q=pin.value.toLowerCase();shown=CMD.filter(c=>(c[0]+c[1]).toLowerCase().includes(q));sel=0;render()});
+addEventListener('keydown',e=>{
+  const typing=/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+  if((e.key==='/'&&!typing)||((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')){e.preventDefault();openP();return}
+  if(!pal.classList.contains('open'))return;
+  if(e.key==='Escape')closeP();
+  if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,shown.length-1);render()}
+  if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);render()}
+  if(e.key==='Enter')run(sel);
+});
+
+/* ---- speckled black background (static, denser to the right like the reference) ---- */
+(function(){
+  const cv=$('#dust'),x=cv.getContext('2d');
+  function paint(){
+    const L=document.documentElement.getAttribute('data-mode')==='light',rgb=L?'40,36,30':'235,230,220';
+    const W=innerWidth,H=innerHeight;cv.width=W;cv.height=H;x.clearRect(0,0,W,H);
+    const n=Math.round(W*H/320);
+    for(let i=0;i<n;i++){
+      const px=Math.random()*W,py=Math.random()*H;
+      const bias=Math.pow(px/W,2.2)*.8+.12;
+      if(Math.random()>bias)continue;
+      const a=Math.random()*(L?.38:.5)*(.4+px/W);
+      x.fillStyle=`rgba(${rgb},${a.toFixed(2)})`;
+      x.fillRect(px|0,py|0,Math.random()<.12?2:1,Math.random()<.12?2:1);
+    }
+  }
+  paint();let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(paint,150)});window.repaintDust=paint;
+})();
+
+</script>
+<script>
+(function(){
+  var m=document.getElementById('resume'),last=null;if(!m)return;
+  function open(){last=document.activeElement;m.hidden=false;document.body.style.overflow='hidden';document.getElementById('rclose').focus()}
+  function close(){m.hidden=true;document.body.style.overflow='';if(last&&last.focus)last.focus()}
+  window.openResume=open;
+  document.querySelectorAll('[data-resume]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open()})});
+  document.getElementById('rclose').addEventListener('click',close);
+  m.addEventListener('click',function(e){if(e.target===m||e.target.id==='rbody')close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close()});
+})();
+(function(){
+  var f=document.querySelector('.frame');if(!f)return;
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(fine&&!rm){
+    f.addEventListener('pointermove',function(e){var r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='perspective(900px) rotateY('+(x*11).toFixed(2)+'deg) rotateX('+(-y*11).toFixed(2)+'deg) translateY(-5px)'});
+    f.addEventListener('pointerleave',function(){f.style.transform=''});
+  }
+  function pop(){f.classList.remove('pop');void f.offsetWidth;f.classList.add('pop')}
+  f.addEventListener('click',pop);
+  f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pop()}});
+})();
+</script>
+</body>
+</html>
