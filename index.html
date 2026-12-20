@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chandan Dalai — Full-Stack Developer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0a0a'/%3E%3Crect x='3' y='3' width='94' height='94' rx='20' fill='none' stroke='%23ff6a2b' stroke-width='3.5'/%3E%3Ctext x='50' y='50' text-anchor='middle' dominant-baseline='central' font-family='Georgia,Times New Roman,serif' font-size='52'%3E%3Ctspan fill='%23f1ede4'%3EC%3C/tspan%3E%3Ctspan fill='%23ff6a2b' font-style='italic'%3ED%3C/tspan%3E%3C/text%3E%3C/svg%3E">
 <meta name="description" content="Chandan Dalai is a full-stack developer from Bhubaneswar, India, building MERN-stack web applications.">
 <meta property="og:title" content="Chandan Dalai — Full-Stack Developer">
 <meta property="og:description" content="MERN-stack projects, internships, skills and certifications.">
@@ -19,9 +20,15 @@
 <div id="bar"></div><div id="cur"></div>
 
 <div id="loader" aria-hidden="true">
-  <div class="row mono"><span>Loading portfolio</span><span id="count">000</span></div>
-  <div class="big">Chandan<br><em>Dalai</em></div>
-  <div class="row mono"><span>Full-stack developer</span><span>Bhubaneswar · India</span></div>
+  <img class="lbg" src="assets/hero-photo.jpg" alt="">
+  <div class="lshade"></div>
+  <div class="lcard">
+    <div class="lmark"><span class="lring"></span><span class="ltile">C<em>D</em></span></div>
+    <div class="lname">CHANDAN</div>
+    <div class="lsub mono">Initializing portfolio</div>
+    <div class="lbarw"><div class="lbar" id="lbar"></div></div>
+    <div class="lrow mono"><span>Loading</span><span id="count">0%</span></div>
+  </div>
 </div>
 
 <header>
@@ -357,8 +364,8 @@ function icon(k){const i=IC[k];return i?`<span class="ib" style="--c:${i[0]}"><s
 
 /* ---- loader ---- */
 (function(){
-  const c=$('#count'),L=$('#loader');let n=0;
-  const t=setInterval(()=>{n+=Math.ceil(Math.random()*14);if(n>=100){n=100;clearInterval(t);setTimeout(()=>{L.classList.add('done');setTimeout(()=>L.remove(),1000);reveal()},220)}c.textContent=String(n).padStart(3,'0')},32);
+  const c=$('#count'),L=$('#loader'),B=$('#lbar');let n=0;
+  const t=setInterval(()=>{n+=Math.ceil(Math.random()*5);if(n>=100){n=100;clearInterval(t);setTimeout(()=>{L.classList.add('done');setTimeout(()=>L.remove(),1000);reveal()},350)}c.textContent=n+'%';B.style.width=n+'%';L.style.setProperty('--p',n/100)},45);
 })();
 
 /* ---- reveal, counters, nav state ---- */
